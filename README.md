@@ -12,13 +12,13 @@
  
 <img align="right" alt="Coding" width="350" src="229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
  
-💻 **Full Stack Web Developer** with **2+ years of experience**  
+💻 **Full Stack Web Developer** with **3+ years of experience**  
 🎯 Strong focus on **Frontend Architecture & UI Performance**  
-🌍 Based in **Hyderabad, India**  
+🌍 Based in **Hyderabad, India** | From **Srikakulam, Andhra Pradesh**
 📧 **manikantavaddi7777@gmail.com** | 📱 **+91 9182761202**
  
 - 🔭 Currently working as **Software Engineer**
-- 💡 Specialized in **React, Angular, Vue, Next.js**
+- 💡 Specialized in **React, Angular, Next.js**
 - 🌱 **Currently learning Generative AI, LLMs & AI-powered Web Apps**
 - 🤝 Open to **Freelancing & Open Source Collaboration**
 - ⚡ Fun fact: I love turning complex UI problems into clean components
